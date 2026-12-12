@@ -21,19 +21,15 @@ require("lazy").setup({
         'nvim-treesitter/nvim-treesitter',
         build = ':TSUpdate'
     },
+    { 'neovim/nvim-lspconfig' },
     {
-        'mason-org/mason-lspconfig.nvim',
+        "kiyoon/jupynium.nvim",
+        build = "uv pip install . --python=$HOME/.virtualenvs/jupynium/bin/python",
         opts = {
-            ensure_installed = {'lua_ls', 'clangd', 'basedpyright'},
-        },
-        dependencies = {
-            { 'mason-org/mason.nvim', opts = {} },
-            { 'neovim/nvim-lspconfig' },
+            python_host = "$HOME/.virtualenvs/jupynium/bin/python",
+            default_notebook_URL = "http://localhost:8888/nbclassic",
         },
     },
-    { 'hrsh7th/cmp-nvim-lsp' },
-    { 'hrsh7th/nvim-cmp' },
-    { 'L3MON4D3/LuaSnip' },
     {
         "folke/trouble.nvim",
         opts = {}, -- for default options, refer to the configuration section for custom setup.

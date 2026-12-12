@@ -3,6 +3,7 @@ require("mystuff.set")
 require("mystuff.func")
 require("mystuff.filetype")
 require("mystuff.swap")
+require("mystuff.lsp")
 
 -- Bootstrap lazy vim
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
