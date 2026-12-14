@@ -6,6 +6,8 @@ vim.opt.signcolumn = "yes"
 -- Make cursor always blocky :)
 vim.opt.guicursor = ""
 
+vim.opt.winborder = "rounded"
+
 -- Set shift width to 4 spaces.
 vim.opt.shiftwidth = 4
 
